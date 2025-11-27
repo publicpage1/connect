@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SOCIAL PREVIEW / THUMBNAIL -->
+  <meta name="description" content="Redirecting to a private area.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Social Network">
+  <meta property="og:description" content="Please wait, redirecting...">
+  <meta property="og:image" content="https://ik.imagekit.io/n2bkgtsis/11211008456778836700.png">
+  <meta property="og:url" content="https://my-private-room.site/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://ik.imagekit.io/n2bkgtsis/11211008456778836700.png">
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:#020617;
+      color:#e5e7eb;
+      font-family:system-ui,Arial,sans-serif;
+      text-align:center;
+    }
+    .box{
+      max-width:520px;
+      padding:30px;
+    }
+    img{
+      width:100%;
+      max-width:420px;
+      border-radius:16px;
+      box-shadow:0 15px 40px rgba(0,0,0,.6);
+      margin-top:20px;
+    }
+  </style>
+
+  <!-- AUTO REDIRECT (RANDOM 0.4–0.6s) -->
+  <script>
+    const delay = 400 + Math.floor(Math.random() * 201); // 400–600 ms
+    setTimeout(function(){
+      window.location.replace("https://my-private-room.site/");
+    }, delay);
+  </script>
+</head>
+
+<body>
+  <div class="box">
+    <h2>Please wait…</h2>
+    <p>You are being redirected.</p>
+    <img src="https://ik.imagekit.io/n2bkgtsis/11211008456778836700.png" alt="Loading">
+  </div>
+</body>
+</html>
